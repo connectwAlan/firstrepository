@@ -1,3 +1,3 @@
 My first git repository.
 <br>
-Author - Devashish Kr Dev
+Author - Devashish Kumar Dev
